@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع A* Pathfinding - المتاهة الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container"></div>
+
+    <div class="ui-panel">
+        <h1>سباق الذكاء الاصطناعي (A*)</h1>
+        <p class="subtitle">انقر مرتين (Double Click) لبناء/هدم الجدران. حرك الماوس للتحكم بالكاميرا.</p>
+        
+        <div class="legend">
+            <h3>دليل الخريطة:</h3>
+            
+            <div class="legend-item">
+                <span class="icon">🏎️</span> 
+                <span>المتسابق (البداية)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="icon">🏁</span> 
+                <span>الهدف (شارة النهاية)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="color-box" style="background-color: #555;"></span> 
+                <span>المسار النهائي (طريق)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="color-box" style="background-color: #88ff88;"></span> 
+                <span>Open Set (عشب - قيد الفحص)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="icon">🌲</span> 
+                <span>Closed Set (شجر - تم استبعاده)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="color-box obstacle"></span> 
+                <span>حاجز (جدار)</span>
+            </div>
+
+            <div class="legend-item">
+                <span class="color-box mud"></span> 
+                <span>طين (طريق وعر - بطيء)</span>
+            </div>
+        </div>
+        
+        <div id="status">الحالة: بانتظار الانطلاق...</div>
+    </div>
+
+    <div class="control-grid">
+        <button onclick="moveCamera('forward')">⬆️</button>
+    </div>
+    <div class="control-grid">
+        <button onclick="moveCamera('left')">⬅️</button>
+        <button onclick="moveCamera('reset')">↺</button>
+        <button onclick="moveCamera('right')">➡️</button>
+    </div>
+    <div class="control-grid">
+        <button onclick="moveCamera('backward')">⬇️</button>
+    </div>
+    <div class="zoom-controls">
+        <button onclick="moveCamera('zoomIn')">➕ تقريب</button>
+        <button onclick="moveCamera('zoomOut')">➖ تبعيد</button>
+    </div> -->
+</div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="astar.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

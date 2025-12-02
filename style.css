@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Cairo', sans-serif;
+    background-color: #111;
+    color: #eee;
+}
+
+#game-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.ui-panel {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 10;
+    width: 300px;
+    text-align: right;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #4facfe;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.legend h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.color-box {
+    width: 15px;
+    height: 15px;
+    border-radius: 3px;
+    margin-left: 10px;
+    display: inline-block;
+}
+
+/* ألوان الدليل */
+.start { background: #ff00ff; }
+.end { background: #ffff00; }
+.path { background: #007bff; box-shadow: 0 0 5px #007bff;}
+.open { background: rgba(0, 255, 0, 0.5); }
+.closed { background: rgba(255, 0, 0, 0.5); }
+.obstacle { background: #333; }
+.mud { background: #5c4033; }
+
+#status {
+    margin-top: 20px;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* تنسيق أزرار التحكم بالكاميرا */
+.camera-controls {
+    position: absolute;
+    bottom: 20px;
+    left: 20px; /* مكانها أسفل اليسار */
+    background: rgba(20, 20, 20, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 10;
+    text-align: center;
+    color: #eee;
+}
+
+.camera-controls h3 {
+    margin: 0 0 10px 0;
+    font-size: 1rem;
+    color: #4facfe;
+}
+
+.camera-controls button {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin: 2px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: 0.2s;
+}
+
+.camera-controls button:hover {
+    background: #007bff;
+    border-color: #007bff;
+}
+
+.zoom-controls {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.zoom-controls button {
+    font-size: 0.9rem;
+    width: 48%;
+}
