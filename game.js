@@ -23,9 +23,9 @@ const mouse = new THREE.Vector2();
 const textureLoader = new THREE.TextureLoader();
 
 // نستخدم صور حقيقية للخامات
-const brickTexture = textureLoader.load('./brick_diffuse.jpg');
-const grassTexture = textureLoader.load('./grasslight-big.jpg');
-const roadTexture = textureLoader.load('./road.jpg'); // تمثيل للطريق
+const brickTexture = textureLoader.load('./texture/brick_diffuse.jpg');
+const grassTexture = textureLoader.load('./texture/grasslight-big.jpg');
+const roadTexture = textureLoader.load('./texture/road.jpg'); // تمثيل للطريق
 // يمكنك استبدال رابط الطريق بأي صورة إسفلت حقيقية
 
 // --- تعريف المواد (Materials) ---
